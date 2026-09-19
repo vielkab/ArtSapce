@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Art Sapce</string>
+    <string name="art">Obra de Arte</string>
+    <string name="mona_lisa">Titulo: Mona Lisa</string>
+    <string name="mona_lisa_artista">Autor: Leonardo da Vinci</string>
+    <string name="mona_lisa_anio">1503</string>
+    <string name="la_noche_estrellada">La Noche Estrellada</string>
+    <string name="la_noche_estrellada_artista">Vincent van Gogh</string>
+    <string name="la_noche_estrellada_anio">1889</string>
+    <string name="el_grito">El Grito</string>
+    <string name="el_grito_artista">Edvard Munch</string>
+    <string name="el_grito_anio">1893</string>
+    <string name="boton_anterior">Anterior</string>
+    <string name="boton_siguiente">Siguiente</string>
+</resources>
